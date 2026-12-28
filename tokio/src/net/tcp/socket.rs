@@ -604,6 +604,7 @@ impl TcpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -614,6 +615,7 @@ impl TcpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -634,6 +636,7 @@ impl TcpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -644,6 +647,7 @@ impl TcpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -668,6 +672,7 @@ impl TcpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -678,6 +683,7 @@ impl TcpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -698,6 +704,7 @@ impl TcpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -708,6 +715,7 @@ impl TcpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -995,7 +1003,7 @@ impl fmt::Debug for TcpSocket {
 
 // These trait implementations can't be build on Windows, so we completely
 // ignore them, even when building documentation.
-#[cfg(any(unix, target_os = "wasi"))]
+#[cfg(any(unix, target_os = "hermit", target_os = "wasi"))]
 cfg_unix_or_wasi! {
     impl AsRawFd for TcpSocket {
         fn as_raw_fd(&self) -> RawFd {

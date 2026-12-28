@@ -57,13 +57,13 @@ macro_rules! cfg_unix {
     }
 }
 
-/// Enables Unix-specific code, including WASI.
-/// Use this macro instead of `cfg(any(unix, target_os = "wasi"))` to generate docs properly.
+/// Enables Unix-specific code, including Hermit and WASI.
+/// Use this macro instead of `cfg(any(unix, target_os = "hermit", target_os = "wasi"))` to generate docs properly.
 macro_rules! cfg_unix_or_wasi {
     ($($item:item)*) => {
         $(
-            #[cfg(any(all(doc, docsrs), unix, target_os = "wasi"))]
-            #[cfg_attr(docsrs, doc(cfg(any(unix, target_os = "wasi"))))]
+            #[cfg(any(all(doc, docsrs), unix, target_os = "hermit", target_os = "wasi"))]
+            #[cfg_attr(docsrs, doc(cfg(any(unix, target_os = "hermit", target_os = "wasi"))))]
             $item
         )*
     }
@@ -375,6 +375,16 @@ macro_rules! cfg_net_unix {
         $(
             #[cfg(all(unix, feature = "net"))]
             #[cfg_attr(docsrs, doc(cfg(all(unix, feature = "net"))))]
+            $item
+        )*
+    }
+}
+
+macro_rules! cfg_net_unix_or_hermit {
+    ($($item:item)*) => {
+        $(
+            #[cfg(all(any(unix, target_os = "hermit"), feature = "net"))]
+            #[cfg_attr(docsrs, doc(cfg(all(any(unix, target_os = "hermit"), feature = "net"))))]
             $item
         )*
     }

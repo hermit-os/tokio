@@ -2102,6 +2102,7 @@ impl UdpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -2112,6 +2113,7 @@ impl UdpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -2132,6 +2134,7 @@ impl UdpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -2142,6 +2145,7 @@ impl UdpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -2166,6 +2170,7 @@ impl UdpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -2176,6 +2181,7 @@ impl UdpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
@@ -2196,6 +2202,7 @@ impl UdpSocket {
         target_os = "solaris",
         target_os = "illumos",
         target_os = "haiku",
+        target_os = "hermit",
         target_os = "wasi",
     )))]
     #[cfg_attr(
@@ -2206,6 +2213,7 @@ impl UdpSocket {
             target_os = "solaris",
             target_os = "illumos",
             target_os = "haiku",
+            target_os = "hermit",
             target_os = "wasi",
         ))))
     )]
